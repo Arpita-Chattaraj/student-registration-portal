@@ -1,0 +1,66 @@
+{
+  "students": [
+    {
+      "id": "48ae",
+      "name": "Arpita",
+      "email": "arpitachattaraj881@gmail.com",
+      "phone": "8918701363",
+      "gender": "Female",
+      "description": "bbbbbbbbbbbb",
+      "category": "School",
+      "hobby": [
+        "Reading"
+      ],
+      "programmingLanguages": [
+        "JavaScript"
+      ],
+      "photo": {}
+    },
+    {
+      "id": "ab3a",
+      "name": "Arpita Chattaraj",
+      "email": "arpita44@gmail.com",
+      "phone": "8918701363",
+      "gender": "Female",
+      "description": "abcd",
+      "category": "School",
+      "hobby": [
+        "Music"
+      ],
+      "programmingLanguages": [
+        "JavaScript"
+      ],
+      "photo": {}
+    }
+  ],
+  "users": [
+    {
+      "id": "57ca",
+      "name": "Arpita",
+      "email": "arpitachattaraj881@gmail.com",
+      "password": "12345678",
+      "phone": ""
+    },
+    {
+      "id": "4598",
+      "name": "Arpita",
+      "email": "arpita881@gmail.com",
+      "password": "12345678",
+      "confirmPassword": "12345678"
+    },
+    {
+      "id": "828a",
+      "name": "Arpita",
+      "email": "arpit1@gmail.com",
+      "password": "12345678",
+      "confirmPassword": "12345678"
+    },
+    {
+      "id": "690a",
+      "name": "riya",
+      "email": "riya21@gmail.com",
+      "password": "14785236",
+      "confirmPassword": "14785236"
+    }
+  ]
+}
